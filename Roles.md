@@ -1,6 +1,6 @@
 There are following roles in this software using which one can accomplish different tasks of respective roles.
 
-## All account can change their own password.
+## All accounts can change their own password.
 
 ## Master
 A master has the authority of creating multiple schools and and their Admins.
