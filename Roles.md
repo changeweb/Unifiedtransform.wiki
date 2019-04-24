@@ -30,6 +30,7 @@ A student is registered to a certain section. He can do following things:
 * View his marks and grades of courses he is added to.
 * View his attendance.
 * Manage his payment (This is not added yet).
+* View teacher's message
 
 ## Librarian
 There could be multiple librarian accounts. A librarian can perform following tasks using their account:
