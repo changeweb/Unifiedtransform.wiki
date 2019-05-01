@@ -2,13 +2,13 @@ This design document tells us about what this software is, how it works and its 
 
 This software can be primarily divided into following features:
 
-* Roles
+* [Roles](https://github.com/changeweb/Unifiedtransform/wiki/Roles)
 * School
 * Department
 * Class
 * Section
 * Course
-* Exam
+* [Exam](https://github.com/changeweb/Unifiedtransform/wiki/Exam)
 * Grade
 * Marking
 * Attendance
